@@ -4,7 +4,7 @@ A survivor game on the back of a giant turtle. Protect a small wandering flame.
 
 **Play it: https://digital-kev.github.io/turtle-sky/**
 
-Use a desktop browser (Chrome, Edge or Firefox) with graphics acceleration on, and a keyboard and mouse or a controller.
+Works in a current browser on a computer, phone or tablet.
 
 | | Keyboard and mouse | Controller |
 |---|---|---|
@@ -14,6 +14,8 @@ Use a desktop browser (Chrome, Edge or Firefox) with graphics acceleration on, a
 | Special | Q or left click | X |
 | Ultimate | E or right click | Y |
 | Menu | Esc or P | Start |
+
+**Phones and tablets:** drag anywhere to move, tap the three buttons to dash, use your special and your ultimate. You aim at the nearest enemy by yourself. Works upright or sideways.
 
 Normal attacks fire by themselves. Progress is saved in your browser.
 
